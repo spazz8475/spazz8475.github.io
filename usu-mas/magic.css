@@ -84,11 +84,11 @@ nav a:hover {
 }
 
 nav a:active {
-  background-color: #4494DA;
+  background-color: #2A6FB0;
   color: #FFFFFF;
 }
 
-nav a:focus {
+a:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
 }
@@ -139,7 +139,7 @@ footer {
   position: absolute;
   top: 1.25em;
   right: 1.5em;
-  background-color: #4494DA;
+  background-color: #2A6FB0;
   color: #FFFFFF;
   font-size: .7em;
   font-weight: bold;
@@ -187,27 +187,27 @@ figcaption {
   border-style: none;
 }
 
-
 /* Tables */
 
 table {
-width: 100%;
-border-collapse: collapse;
-margin-top: 1em;
-}
-
-th, td {
-padding: .75em 1em;
-text-align: left;
-border-bottom: 1px solid #DCE6F5;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
 }
 
 caption {
   text-align: left;
   font-style: italic;
   font-size: .85em;
-  color: #5a6878;
+  color: #5A6878;
   padding-bottom: .75em;
+}
+
+th,
+td {
+  padding: .75em 1em;
+  text-align: left;
+  border-bottom: 1px solid #DCE6F5;
 }
 
 thead th {
@@ -221,10 +221,11 @@ tbody tr:nth-of-type(even) {
 
 tbody th {
   font-weight: normal;
-  border-top: #0F2439;
+  color: #0F2439;
 }
 
-tfoot th, tfoot td {
+tfoot th,
+tfoot td {
   font-weight: bold;
   border-top: 2px solid #0F2439;
 }
@@ -243,26 +244,25 @@ form {
   gap: .4em;
 }
 
-.field label, legend {
+.field label,
+legend {
   font-weight: bold;
-  color: #0F2439
+  color: #0F2439;
 }
 
 input[type="text"],
 input[type="email"],
 select,
 textarea {
-font: inherit;
-padding: .7em .9em;
-border: 1px solid #B8C7DD;
-border-radius: 8px;
-background-color: #FFFFFF;
+  font: inherit;
+  padding: .7em .9em;
+  border: 1px solid #B8C7DD;
+  border-radius: 8px;
+  background-color: #FFFFFF;
 }
 
 textarea {
   resize: vertical;
-  width: 100%;
-  box-sizing: border-box;
 }
 
 input:focus,
@@ -296,10 +296,19 @@ button {
 }
 
 button:hover {
-  background-color: #4494DA;
+  background-color: #2A6FB0;
 }
 
 button:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
+}
+
+.form-message {
+  background-color: #F3F7FD;
+  border: 1px solid #DCE6F5;
+  border-radius: 8px;
+  padding: 1em 1.25em;
+  margin: 0;
+  color: #0F2439;
 }
