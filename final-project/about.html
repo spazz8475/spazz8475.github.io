@@ -12,7 +12,6 @@
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="#resources">Find Resources</a></li>
           <li><a href="about.html">About the Mission</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -24,6 +23,34 @@
         <h2>About Us</h2>
         <p>Hi there, my name is Justin and I'm a father who's lost three babies to miscarriage and stillbirth. All of these losses happened in the first few years of my marriage to my wonderful wife and we've been wrecked by what's happened. If you're reading this, you're probably in the same boat as us. I'm sorry for what you've been through; it's never easy to talk about losing a baby, especially as a man.</p>
         <p>I've wanted a space to talk about my babies and that's one of the inspirations behind this website. Keeping their memory alive here allows me to always find a space where they can live on, even if it's on a small interent page. </p>
+      </section>
+
+      <!-- Story submission form -->
+      <section id="share-story">
+        <h2>Share your story</h2>
+        <p>If you'd like, tell us about your baby. Your story will appear below so other dads can read it and remember your child with you.</p>
+
+        <form id="story-form" novalidate>
+          <p>
+            <label for="storyName">Your name *</label><br>
+            <input type="text" id="storyName" name="storyName" autocomplete="name" maxlength="80" required>
+          </p>
+
+          <p>
+            <label for="storyText">Your story *</label><br>
+            <textarea id="storyText" name="storyText" rows="8" maxlength="3000" required></textarea>
+            <span class="char-count" id="charCount">0 / 3000</span>
+          </p>
+
+          <button type="submit">Share my story</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <!-- Submitted stories appear here -->
+      <section id="stories">
+        <h2>Stories from other dads</h2>
+        <div id="story-list"></div>
       </section>
     </main>
 
