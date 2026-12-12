@@ -280,6 +280,28 @@ textarea {
   color: #5d6b73;
 }
 
+/* ---------- Photos ---------- */
+.photo {
+  margin: 0 0 1.75rem;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 26rem;
+  object-fit: cover;
+  object-position: 50% 65%; /* keeps the baby's hand in frame when cropped */
+  border-radius: 2px;
+}
+
+.photo figcaption {
+  margin-top: 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: #5d6b73;
+}
+
 /* ---------- Small screens ---------- */
 @media (max-width: 600px) {
   body {
