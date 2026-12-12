@@ -4,7 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Share Your Story | The Grief of Dads</title>
+    <meta name="author" content="Justin" />
+    <meta
+      name="description"
+      content="Share your baby's story and read stories from other grieving fathers who are remembering their little ones."
+    />
+    <meta
+      name="keywords"
+      content="share your story, baby loss stories, miscarriage stories, stillbirth stories, remembering your baby"
+    />
     <link rel="stylesheet" href="project.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
   </head>
   <body>
     <header>
@@ -12,8 +28,8 @@
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About the Mission</a></li>
           <li><a href="share-story.html">Share Your Story</a></li>
+          <li><a href="about.html">About the Mission</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
@@ -22,33 +38,67 @@
     <main>
       <section id="share-intro">
         <h2>Share Your Story</h2>
-        <p>We'd love to hear about your little one so we can remember your baby. If you'd like to share, please write about your baby in any capacity you feel comfortable sharing. Please be mindful to details that might be painful for others to read. Including details like your baby's name, birthday, loss day, height, weight, features like hair color, fingers and toes, funeral arrangements, or ways to remember your baby are all welcome.</p>
-        <p>Please ensure you think about your dubmission before selecting "Share my story". This will be your story, and it will be public for all to read.</p>
+        <p>
+          We'd love to hear about your little one so we can remember your baby.
+          If you'd like to share, please write about your baby in any capacity
+          you feel comfortable sharing. Please be mindful to details that might
+          be painful for others to read. 
+        </p>
+        <p>
+          Including details like your baby's name, birthday, loss day, height, weight, features like hair color,
+          fingers and toes, funeral arrangements, or ways to remember your baby are all welcome.
+        </p>
+        <p>
+          Please ensure you think about your submission before selecting "Share
+          my story". This will be your story, and it will be public for all to
+          read.
+        </p>
       </section>
 
       <section id="share-story">
         <h2>What Would You Like to Share?</h2>
-        <p>Write your story in the box below. Once you are finished, share your story!</p>
+        <p>
+          Write your story in the box below. Once you are finished, share your
+          story!
+        </p>
 
         <form id="story-form" novalidate>
           <p>
-            <label for="storyName">Your name *</label><br>
-            <input type="text" id="storyName" name="storyName" autocomplete="name" maxlength="80" required>
+            <label for="storyName">Your name *</label><br />
+            <input
+              type="text"
+              id="storyName"
+              name="storyName"
+              autocomplete="name"
+              maxlength="80"
+              required
+            />
           </p>
 
           <p>
-            <label for="storyText">Your story *</label><br>
-            <textarea id="storyText" name="storyText" rows="8" maxlength="3000" required></textarea>
+            <label for="storyText">Your story *</label><br />
+            <textarea
+              id="storyText"
+              name="storyText"
+              rows="8"
+              maxlength="3000"
+              required
+            ></textarea>
             <span class="char-count" id="charCount">0 / 3000</span>
           </p>
 
           <button type="submit">Share my story</button>
-          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p
+            class="form-status"
+            id="formStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
         </form>
       </section>
 
       <section id="stories">
-        <h2>Stories from other dads</h2>
+        <h2>Stories From Other Dads</h2>
         <div id="story-list"></div>
       </section>
     </main>

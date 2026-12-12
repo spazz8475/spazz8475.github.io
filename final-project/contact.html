@@ -1,62 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact us</title>
-  <link rel="stylesheet" href="project.css" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | The Grief of Dads</title>
+    <meta name="author" content="Justin" />
+    <meta
+      name="description"
+      content="Get in touch with us. Send us a message and we'll get back to you."
+    />
+    <meta
+      name="keywords"
+      content="contact us, grief support, grieving fathers, baby loss"
+    />
+    <link rel="stylesheet" href="project.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-T94XCVSM');</script>
-  <!-- End Google Tag Manager -->
-</head>
-<body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T94XCVSM"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-T94XCVSM");
+    </script>
+    <!-- End Google Tag Manager -->
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-T94XCVSM"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
 
-  <main>
-    <h1>The Grief of Dads</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About the Mission</a></li>
-        <li><a href="share-story.html">Share Your Story</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-      </ul>
-    </nav>
-    <p>Leave your name, email and a message and we'll get back to you. Fields marked * are required.</p>
-
-    <form action="https://formspree.io/f/meakarbq" method="post">
+    <main>
+      <h1>The Grief of Dads</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="share-story.html">Share Your Story</a></li>
+          <li><a href="about.html">About the Mission</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
       <p>
-        <label for="fullName">Full name *</label><br>
-        <input type="text" id="fullName" name="fullName" autocomplete="name" required>
+        Leave your name, email and a message and we'll get back to you. Fields
+        marked * are required.
       </p>
 
-      <p>
-        <label for="email">Email address *</label><br>
-        <input type="email" id="email" name="email" autocomplete="email" required>
-      </p>
+      <form action="https://formspree.io/f/meakarbq" method="post">
+        <p>
+          <label for="fullName">Full name *</label><br />
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            autocomplete="name"
+            required
+          />
+        </p>
 
-      <p>
-        <label for="message">Message *</label><br>
-        <textarea id="message" name="message" rows="6" maxlength="3000" required></textarea>
-      </p>
+        <p>
+          <label for="email">Email address *</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          />
+        </p>
 
-      <!-- Sets the subject line of the email you receive -->
-      <input type="hidden" name="_subject" value="New message from The Grief of Dads">
+        <p>
+          <label for="message">Message *</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            maxlength="3000"
+            required
+          ></textarea>
+        </p>
 
-      <button type="submit">Send</button>
-    </form>
-  </main>
+        <!-- Sets the subject line of the email you receive -->
+        <input
+          type="hidden"
+          name="_subject"
+          value="New message from The Grief of Dads"
+        />
 
-  <footer>
-    <p>&copy; 2026 Grieving Fathers. All rights reserved.</p>
-  </footer>
-</body>
+        <button type="submit">Send</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Grieving Fathers. All rights reserved.</p>
+    </footer>
+  </body>
 </html>

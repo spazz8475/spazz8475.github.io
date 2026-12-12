@@ -6,6 +6,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&family=Work+Sans:wght@400;500&display=swap");
 
 /* ---------- Colour and type tokens ---------- */
+/* Honestly, I had Claude do this so I could try and find a soft color palette. This has been a hard project to work on since it's really close to my heart, and I wanted to include some greens since that's my favorite color but also have it be somewhat muted. I don't remmeber if we learned this, so it's new to me, but it ended up working pretty well overall! */
 :root {
   --mist:     #e9edee;   /* page background, soft evening grey-blue */
   --paper:    #f9fafa;   /* content surfaces */
